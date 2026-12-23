@@ -41,7 +41,7 @@ test('the shipped manifest has a version, and it is the one read', async () => {
 
 const release = (tag: string, fields: Record<string, unknown> = {}) => ({
   tag_name: tag,
-  html_url: `https://github.com/0xskars/todo-kanso/releases/tag/${tag}`,
+  html_url: `https://github.com/ryohei-izumi-0702/todo-kanso/releases/tag/${tag}`,
   draft: false,
   prerelease: false,
   ...fields
@@ -84,7 +84,7 @@ test('check: current, newer and ahead against the latest stable release', async 
   assert.equal(same.calls.length, 1)
   const [{ url, init }] = same.calls
   assert.equal(url, LATEST_API)
-  assert.equal(url, 'https://api.github.com/repos/0xskars/todo-kanso/releases/latest')
+  assert.equal(url, 'https://api.github.com/repos/ryohei-izumi-0702/todo-kanso/releases/latest')
   assert.equal(init.method, 'GET')
   assert.equal(init.credentials, 'omit')
   assert.equal(init.redirect, 'manual')
