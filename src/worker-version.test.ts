@@ -12,7 +12,7 @@ afterEach(async () => {
 
 const shipped = async (): Promise<string> => manifestVersion(await readFile('orca-plugin.json', 'utf8')) ?? 'unreadable'
 
-const release = (tag: string) => ({ tag_name: tag, html_url: `https://github.com/0xskars/todo-kanso/releases/tag/${tag}`, draft: false, prerelease: false })
+const release = (tag: string) => ({ tag_name: tag, html_url: `https://github.com/ryohei-izumi-0702/todo-kanso/releases/tag/${tag}`, draft: false, prerelease: false })
 
 test('version.get answers the version of the shipped orca-plugin.json', async () => {
   worker = await mountWorker(workerModule, { host: mockHost() })
