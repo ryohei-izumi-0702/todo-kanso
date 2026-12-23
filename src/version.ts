@@ -1,12 +1,12 @@
 // The version this build ships and the one read-only check for a newer stable release on GitHub.
 
 /** This plugin's own repository; a fork that keeps it still checks the original's releases. */
-export const REPO = '0xskars/todo-kanso'
+export const REPO = 'ryohei-izumi-0702/todo-kanso'
 /** GitHub's latest release: never a draft or a pre-release. */
 export const LATEST_API = `https://api.github.com/repos/${REPO}/releases/latest`
 export const RELEASES_URL = `https://github.com/${REPO}/releases/latest`
 /** Todo Kanso's page in Orca's plugin directory; its Open in Orca opens the plugin in Orca's Settings › Plugins. */
-export const CATALOG_URL = 'https://orca.dev/plugins/0xskars/todo-kanso'
+export const CATALOG_URL = 'https://orca.dev/plugins/ryohei-izumi-0702/todo-kanso'
 export const CHECK_TIMEOUT_MS = 8000
 /** A release answer is a few KB; anything past this is not one. */
 const MAX_ANSWER = 512 * 1024
