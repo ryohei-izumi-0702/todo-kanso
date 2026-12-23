@@ -6,7 +6,8 @@ export const REPO = 'ryohei-izumi-0702/todo-kanso'
 export const LATEST_API = `https://api.github.com/repos/${REPO}/releases/latest`
 export const RELEASES_URL = `https://github.com/${REPO}/releases/latest`
 /** Todo Kanso's page in Orca's plugin directory; its Open in Orca opens the plugin in Orca's Settings › Plugins. */
-export const CATALOG_URL = 'https://orca.dev/plugins/ryohei-izumi-0702/todo-kanso'
+// export const CATALOG_URL = 'https://orca.dev/plugins/ryohei-izumi-0702/todo-kanso'
+export const CATALOG_URL = `https://github.com/${REPO}`
 export const CHECK_TIMEOUT_MS = 8000
 /** A release answer is a few KB; anything past this is not one. */
 const MAX_ANSWER = 512 * 1024
